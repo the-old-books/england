@@ -1,0 +1,15 @@
+/build/
+/.cache/
+/.logos-cache.lock
+__pycache__/
+/england-*/build/
+/england-*/master*.pdf
+/england-*/.logos.lock
+/england-*/build-report.json.gz
+/england-*/cover*.pdf
+/england-*/pdf/*-volume-*.pdf
+/england-*/ebook/*.epub
+/england-*/pub/**/*.pdf
+/england-*/pub/**/*-report.json*
+/england-*/pub/**/*-manifest.json*
+/.archive/
