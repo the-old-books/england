@@ -15,8 +15,7 @@ help:
 	    'make BOOK opens its PDF; make rebuild-BOOK typesets the editable sources.' \
 	    'make build | check | install | develop | uninstall | clean'
 
-open open-pdf: beowulf
-pdf: build/beowulf.pdf
+pdf open open-pdf: beowulf
 build: $(PDFS)
 rebuild: $(REBUILDS)
 
